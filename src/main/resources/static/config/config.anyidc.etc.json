@@ -1,0 +1,12 @@
+{
+	"list": [
+		{
+			"name" : "fincertcorp-relay"
+			, "level": 2
+			, "urls": {
+				"provider": "https://mobile.anyid.dev:1449/fincertCorp/v2/index.jsp"
+				, "extract": "https://mobile.anyid.dev:1449/fincertcorp/v2/extract.jsp"
+			}
+		}
+	]
+}

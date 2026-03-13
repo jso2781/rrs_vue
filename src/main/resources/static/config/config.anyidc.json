@@ -1,0 +1,56 @@
+{
+	"list" : [{
+			"name" : "vrs-relay",
+			"level" : 1,
+			"instt" : "MOIS-GOV24",
+			"urls" : {
+				"provider" : "https://mobile.anyid.dev:1455/vrs/v2.2/index.jsp",
+				"extract" : "/vrs/extract"
+			}
+		}, {
+			"name" : "fincert-relay",
+			"level" : 2,
+			"urls" : {
+				"provider" : "https://crt.anyid.dev:1456/fincert/v2.1/index.jsp"
+			}
+		}, {
+			"name" : "fincertcorp-relay",
+			"level" : 2,
+			"urls" : {
+				"provider" : "https://crt.anyid.dev:1456/fincertCorp/v2.1/index.jsp"
+			}
+		}, {
+			"name" : "magcert-relay",
+			"level" : 2,
+			"urls" : {
+				"provider" : "https://crt.anyid.dev:1456/MagicLine4Web/v2.1/share.jsp"
+			}
+		}, {
+			"name" : "esign-relay",
+			"level" : 2,
+			"urls" : {
+				"provider" : "https://easysign.anyid.go.kr/esign",
+				"accInfo" : "/anyid/esign/accessInfo",
+				"extract" : "/anyid/esign/extractInfo"
+			}
+		}, {
+			"name" : "social-relay",
+			"level" : 3,
+			"urls" : {
+				"provider" : "https://www.anyid.dev:1443/pid/auth.do",
+				"accInfo" : "/pid/accessInfo",
+				"redirectUri" : "https://www.anyid.dev:1443/redirect.jsp",
+				"extract" : "/pid/extract"
+			}
+		}
+	],
+	"calloutBox" : {
+		"urls" : {
+			"userMng" : "https://www.anyid.dev:1451/anyid/user/mngclsf",
+			"userReg" : "https://www.anyid.dev:1451/anyid/user/regclsf"
+		}
+	},
+	"organization" : {
+		"srvcNo" : "1000001067"
+	}
+}
